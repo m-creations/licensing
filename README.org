@@ -2,41 +2,44 @@
 
 This repository hosts some public licence files related to our work.
 
-* Contributor License Agreement
+** Contributor License Agreement
 
-Contributors to projects under the [m-creations](https://github.com/m-creations) organization must accept the The **Contributor License Agreement** (CLA) before their contributions can be merged.
+Contributors to projects under the [[https://github.com/m-creations][m-creations]] organization must accept the The *Contributor License Agreement* (CLA) before their contributions can be merged.
 
-- [`CONTRIBUTOR_LICENCE_AGREEMENT.md`](CONTRIBUTOR_LICENCE_AGREEMENT.md) - The full text of the Contributor License Agreement.
+- [[./CONTRIBUTOR_LICENCE_AGREEMENT.md][CONTRIBUTOR_LICENCE_AGREEMENT.md]] - The full text of the Contributor License Agreement.
 
-** How signing works
+*** How signing works
 
-We use the [CLA Assistant Lite](https://github.com/DataDog/contributor-assistant-github-action) workflow. When you open your first pull request to a participating m-creations project, a bot will post a comment asking you to read [`CONTRIBUTOR_LICENCE_AGREEMENT.md`](CONTRIBUTOR_LICENCE_AGREEMENT.md) and reply with:
+We use the [[https://github.com/DataDog/contributor-assistant-github-action][CLA Assistant Lite]] workflow. When you open your first pull request to a participating m-creations project, a bot will post a comment asking you to read [[./CONTRIBUTOR_LICENCE_AGREEMENT.md][CONTRIBUTOR_LICENCE_AGREEMENT.md]] and reply with:
 
 ```
 I have read the Contributor Licence Agreement (CLA) Document and I hereby sign the CLA.
 ```
 
-Once you reply, your signature is recorded **inside the same project repository** on a branch named `contributor-signatures` under `contributor-signatures/v1/cla.json`. You will be asked to sign once per project; signatures are not consolidated across the organization at this time.
+Once you reply, your signature is recorded *inside the same project repository* on a branch named ~contributor-signatures~ under ~contributor-signatures/v1/cla.json~. You will be asked to sign once per project; signatures are not consolidated across the organization at this time.
 
-## Why a CLA?
+*** Why a CLA?
 
 The CLA ensures that:
 
-1. **You own the contribution** (or are authorized to submit it on behalf of an employer).
-2. **You grant m-creations GmbH a perpetual, worldwide, royalty-free licence** to use, modify and redistribute your contribution under the project's open-source licence.
-3. **Patent claims** that may cover your contribution are licensed under the same terms.
-4. **No future surprises**: the project can continue to be relicensed or used in derivative works without revisiting individual contributors.
+1. *You own the contribution* (or are authorized to submit it on behalf of an employer).
+2. *You grant m-creations GmbH a perpetual, worldwide, royalty-free licence* to use, modify and redistribute your contribution under the project's open-source licence.
+3. *Patent claims* that may cover your contribution are licensed under the same terms.
+4. *No future surprises*: the project can continue to be relicensed or used in derivative works without revisiting individual contributors.
 
 The CLA does not change the open-source nature of the project. Your code remains under the open source licence of the project to which you contribute; you retain copyright and the right to use your own contributions anywhere else.
 
-## Privacy
+*** Privacy
 
-Signatures contain only the public information already exposed by your GitHub profile (username, numeric ID) plus the timestamp of acceptance and the PR number where it was given. No additional personal data is collected. For GDPR erasure requests email **privacy@m-creations.com**.
+Signatures contain only the public information already exposed by your GitHub profile (username, numeric ID) plus the timestamp of acceptance and the PR number where it was given. No additional personal data is collected. For GDPR erasure requests email *privacy@m-creations.com*.
 
-## Questions
+*** Questions
 
-Open an issue in this repository, or email **opensource@m-creations.com**.
+Open an issue in this repository, or email *opensource@m-creations.com*.
 
-## Licence
+** Licence
 
-The text in this repository is published under [Creative Commons Zero (CC0 1.0 Universal)](https://creativecommons.org/publicdomain/zero/1.0/) - the documents themselves are dedicated to the public domain so they can be reused freely.
+The text in this repository is published under [[./LICENSES/CC0-1.0.txt][Creative Commons Zero (CC0 1.0 Universal)]] - the documents themselves are dedicated to the public domain so they can be reused freely.
+
+SPDX-License-Identifier: CC0-1.0  
+SPDX-FileCopyrightText: © 2026 m-creations GmbH

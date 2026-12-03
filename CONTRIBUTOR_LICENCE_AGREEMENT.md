@@ -1,6 +1,8 @@
 # Contributor Licence Agreement
 
-Version 1.0, 2026-11-18
+Version 1.0, 2026-11-18  
+SPDX-License-Identifier: CC0-1.0  
+SPDX-FileCopyrightText: © 2026 m-creations GmbH
 
 This agreement is concluded between the person or legal entity that
 accepts it (the "Contributor") and m-creations GmbH, Mainz, Germany
@@ -17,18 +19,18 @@ Contribution and may use it for any other purpose.
 
 ## 2. Definitions
 
-"Contribution"
+"Contribution"  
 any work of authorship, including source code, documentation, tests,
 data and configuration, and any modification of existing material,
 that the Contributor intentionally submits to a Project for inclusion,
 for example as a merge request, pull request, patch or attachment to
 an issue.
 
-"Project"
+"Project"  
 any software project that m-creations manages or publishes and that
 refers to this agreement in its contributing guide.
 
-"Contributor"
+"Contributor"  
 the person or legal entity that accepts this agreement. For a legal
 entity, the term includes every entity that controls it, is controlled
 by it or is under common control with it.
